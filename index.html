@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Kala Sanskar Design Studio, Gaya — design entrance coaching for NIFT, NID, UCEED, CEED, B.Arch & NATA since 1999, by Rathore Sir. NIFT 2026: seven ranks in the All-India Top 100." />
+    <link rel="icon" href="data:," />
+    <title>Kala Sanskar Design Studio — NIFT, NID, UCEED, B.Arch Coaching in Gaya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #faf6ee;
+        --bg-soft: #f3ecdd;
+        --surface: #fffdf8;
+        --ink: #211a10;
+        --ink-soft: #5c5342;
+        --gold: #a97b0f;
+        --gold-bright: #c9962e;
+        --gold-soft: #f0dfae;
+        --red: #9c2b2e;
+        --line: #e2d7bf;
+        --dark-band: #171208;
+        --dark-band-ink: #f5ecd7;
+        --shadow: 0 18px 40px rgba(58, 42, 8, 0.14);
+        --radius: 14px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --bg: #14100a;
+          --bg-soft: #1c1710;
+          --surface: #201a11;
+          --ink: #f3ead3;
+          --ink-soft: #c4b894;
+          --gold: #d9ab45;
+          --gold-bright: #e8bc5c;
+          --gold-soft: #4a3a14;
+          --red: #e08a8d;
+          --line: #3a3020;
+          --dark-band: #0d0a05;
+          --dark-band-ink: #f5ecd7;
+          --shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Mukta", "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.6;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: inherit; }
+      h1, h2, h3, .display { font-family: "Rozha One", "Georgia", serif; font-weight: 400; line-height: 1.18; margin: 0; }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]), textarea { min-height: 2.25rem; }
+      .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- top strip ---------- */
+      .topstrip {
+        background: var(--dark-band); color: var(--dark-band-ink);
+        font-size: 0.86rem; padding: 7px 0;
+      }
+      .topstrip .wrap { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center; justify-content: space-between; }
+      .topstrip a { color: var(--gold-bright); text-decoration: none; font-weight: 700; }
+      .topstrip .stars { color: var(--gold-bright); letter-spacing: 1px; }
+
+      /* ---------- header ---------- */
+      header.site {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--bg) 92%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav { display: flex; align-items: center; gap: 18px; padding: 12px 0; }
+      .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; margin-right: auto; }
+      .brand-mark {
+        width: 46px; height: 46px; flex: 0 0 46px; border-radius: 50%;
+        background: var(--dark-band); color: var(--gold-bright);
+        display: grid; place-items: center; font-family: "Rozha One", serif; font-size: 1.35rem;
+        border: 2px solid var(--gold);
+      }
+      .brand-name { font-family: "Rozha One", serif; font-size: 1.28rem; line-height: 1.1; }
+      .brand-sub { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); font-weight: 700; }
+      nav.links { display: flex; gap: 4px; align-items: center; }
+      nav.links a {
+        text-decoration: none; font-weight: 600; font-size: 0.98rem;
+        padding: 9px 12px; border-radius: 8px; min-height: 2.25rem; display: inline-flex; align-items: center;
+      }
+      nav.links a:hover { background: var(--bg-soft); }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        text-decoration: none; font-weight: 700; border-radius: 10px;
+        padding: 11px 20px; min-height: 2.75rem; border: 1.5px solid transparent; cursor: pointer;
+        font-family: inherit; font-size: 1rem; transition: transform 0.15s ease, background 0.15s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-gold { background: var(--gold); color: #fff8e7; }
+      .btn-gold:hover { background: var(--gold-bright); }
+      .btn-ink { background: var(--ink); color: var(--bg); }
+      .btn-outline { border-color: var(--ink); color: var(--ink); background: transparent; }
+      .btn-wa { background: #1faa55; color: #fff; }
+      .btn-wa:hover { background: #178a44; }
+      .menu-btn { display: none; background: none; border: 1.5px solid var(--line); border-radius: 10px; padding: 8px 12px; font-size: 1.15rem; cursor: pointer; color: var(--ink); }
+
+      /* ---------- hero ---------- */
+      .hero { padding: 52px 0 30px; position: relative; overflow: hidden; }
+      .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 44px; align-items: center; }
+      .hero .dev { font-family: "Rozha One", serif; color: var(--gold); font-size: 1.15rem; letter-spacing: 0.04em; }
+      .hero h1 { font-size: clamp(2.3rem, 5.2vw, 3.7rem); margin: 10px 0 16px; }
+      .hero h1 em { font-style: normal; color: var(--gold); }
+      .hero p.lede { font-size: 1.13rem; color: var(--ink-soft); max-width: 34rem; margin: 0 0 24px; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+      .stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+      .stat { border-top: 3px solid var(--gold); padding-top: 10px; }
+      .stat b { display: block; font-family: "Rozha One", serif; font-size: 1.5rem; font-weight: 400; line-height: 1.1; }
+      .stat span { font-size: 0.82rem; color: var(--ink-soft); font-weight: 600; }
+      .hero-photo { position: relative; }
+      .hero-photo::before {
+        content: ""; position: absolute; inset: 18px -14px -14px 18px;
+        border: 2px solid var(--gold); border-radius: var(--radius); z-index: 0;
+      }
+      .hero-photo img { position: relative; z-index: 1; border-radius: var(--radius); box-shadow: var(--shadow); aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+      .hero-badge {
+        position: absolute; z-index: 2; left: -14px; bottom: 26px;
+        background: var(--dark-band); color: var(--dark-band-ink);
+        padding: 12px 18px; border-radius: 12px; box-shadow: var(--shadow);
+      }
+      .hero-badge b { display: block; font-family: "Rozha One", serif; font-weight: 400; font-size: 1.25rem; color: var(--gold-bright); }
+      .hero-badge span { font-size: 0.8rem; }
+
+      /* ---------- exam ticker ---------- */
+      .ticker { background: var(--dark-band); color: var(--dark-band-ink); padding: 13px 0; margin-top: 44px; }
+      .ticker .wrap { display: flex; flex-wrap: wrap; gap: 8px 26px; justify-content: center; font-weight: 700; letter-spacing: 0.06em; font-size: 0.95rem; }
+      .ticker span::before { content: "◆"; color: var(--gold-bright); margin-right: 26px; }
+      .ticker span:first-child::before { content: ""; margin: 0; }
+
+      /* ---------- sections ---------- */
+      section { padding: 64px 0; }
+      section.alt { background: var(--bg-soft); }
+      section.dark { background: var(--dark-band); color: var(--dark-band-ink); }
+      .sec-head { max-width: 44rem; margin-bottom: 34px; }
+      .sec-head h2 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); margin-bottom: 10px; }
+      .sec-head p { color: var(--ink-soft); margin: 0; }
+      section.dark .sec-head p { color: #cfc09c; }
+      .rule { width: 64px; height: 4px; background: var(--gold); border-radius: 2px; margin-bottom: 16px; }
+
+      /* ---------- toppers ---------- */
+      .tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
+      .tab {
+        border: 1.5px solid var(--gold); background: transparent; color: inherit;
+        font-family: inherit; font-weight: 700; font-size: 0.98rem;
+        padding: 9px 18px; border-radius: 999px; cursor: pointer; min-height: 2.75rem;
+      }
+      .tab[aria-selected="true"] { background: var(--gold); color: #fff8e7; }
+      .topper-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 16px; }
+      .topper {
+        background: var(--surface); color: var(--ink); border-radius: var(--radius);
+        padding: 22px 18px 18px; text-align: center; border: 1px solid var(--line);
+        position: relative; overflow: hidden;
+      }
+      section.dark .topper { background: #241c0e; color: var(--dark-band-ink); border-color: #453a1e; }
+      .topper .air {
+        font-family: "Rozha One", serif; font-size: 2rem; color: var(--gold);
+        line-height: 1; margin-bottom: 4px;
+      }
+      .topper .air small { font-size: 0.85rem; letter-spacing: 0.08em; }
+      .avatar {
+        width: 74px; height: 74px; margin: 0 auto 12px; border-radius: 50%;
+        display: grid; place-items: center;
+        font-family: "Rozha One", serif; font-size: 1.7rem;
+        background: var(--gold-soft); color: var(--gold); border: 2px solid var(--gold);
+      }
+      .topper h3 { font-size: 1.3rem; margin-bottom: 2px; }
+      .topper p { margin: 0; font-size: 0.88rem; color: var(--ink-soft); font-weight: 600; }
+      section.dark .topper p { color: #cfc09c; }
+      .topper.first { border: 2px solid var(--gold); }
+      .topper .crown { position: absolute; top: 10px; right: 14px; color: var(--gold); font-size: 1.05rem; }
+      .rank-note { margin-top: 22px; font-size: 0.98rem; }
+      .rank-note b { color: var(--gold-bright); }
+      [hidden] { display: none !important; }
+
+      /* ---------- courses ---------- */
+      .course-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+      .course {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 26px 24px; display: flex; flex-direction: column; gap: 8px;
+      }
+      .course .exam { font-family: "Rozha One", serif; font-size: 1.7rem; color: var(--gold); line-height: 1; }
+      .course h3 { font-size: 1.22rem; }
+      .course p { margin: 0; color: var(--ink-soft); font-size: 0.97rem; }
+      .course ul { margin: 6px 0 0; padding: 0; list-style: none; font-size: 0.95rem; }
+      .course ul li { padding: 5px 0 5px 22px; position: relative; border-top: 1px dashed var(--line); }
+      .course ul li::before { content: "✦"; position: absolute; left: 2px; color: var(--gold); font-size: 0.8rem; top: 8px; }
+      .course .who { margin-top: auto; padding-top: 10px; font-weight: 700; font-size: 0.88rem; color: var(--red); }
+
+      /* ---------- batches ---------- */
+      .batch-table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); }
+      .batch-table th, .batch-table td { text-align: left; padding: 15px 18px; vertical-align: top; }
+      .batch-table thead th { background: var(--dark-band); color: var(--dark-band-ink); font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; }
+      .batch-table tbody tr + tr { border-top: 1px solid var(--line); }
+      .batch-table .bname { font-family: "Rozha One", serif; font-size: 1.12rem; white-space: nowrap; }
+      .batch-table td { font-size: 0.97rem; }
+      .batch-table .time { font-weight: 800; color: var(--gold); white-space: nowrap; }
+      .batch-cards { display: none; }
+      .batch-note { margin-top: 16px; color: var(--ink-soft); font-size: 0.95rem; }
+      .batch-note b { color: var(--ink); }
+
+      /* ---------- why / about ---------- */
+      .split { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+      .split img.photo { border-radius: var(--radius); box-shadow: var(--shadow); aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+      .why-list { display: grid; gap: 14px; margin-top: 20px; }
+      .why-item { display: flex; gap: 14px; }
+      .why-item .n {
+        flex: 0 0 40px; width: 40px; height: 40px; border-radius: 50%;
+        border: 2px solid var(--gold); color: var(--gold);
+        display: grid; place-items: center; font-family: "Rozha One", serif; font-size: 1.05rem;
+      }
+      .why-item h3 { font-size: 1.12rem; margin-bottom: 2px; }
+      .why-item p { margin: 0; color: var(--ink-soft); font-size: 0.96rem; }
+
+      /* ---------- gallery ---------- */
+      .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+      .gallery figure { margin: 0; }
+      .gallery img { border-radius: 12px; aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+      .gallery figcaption { font-size: 0.85rem; color: var(--ink-soft); margin-top: 7px; font-weight: 600; }
+      .sample-note { margin-top: 14px; font-size: 0.85rem; color: var(--ink-soft); }
+
+      /* ---------- reviews ---------- */
+      .review-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+      .review { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+      .review .stars { color: var(--gold); letter-spacing: 2px; margin-bottom: 10px; }
+      .review p { margin: 0 0 12px; font-size: 1rem; }
+      .review footer { font-weight: 700; font-size: 0.9rem; color: var(--ink-soft); }
+      .rating-banner { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 26px; }
+      .rating-banner .score { font-family: "Rozha One", serif; font-size: 2.6rem; color: var(--gold); line-height: 1; }
+
+      /* ---------- enquiry / visit ---------- */
+      .visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+      form.enquiry { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; display: grid; gap: 14px; }
+      form.enquiry label { font-weight: 700; font-size: 0.92rem; display: grid; gap: 6px; }
+      form.enquiry input, form.enquiry select, form.enquiry textarea {
+        font-family: inherit; font-size: 1rem; padding: 11px 13px;
+        border: 1.5px solid var(--line); border-radius: 9px; background: var(--bg); color: var(--ink); width: 100%;
+      }
+      form.enquiry input:focus, form.enquiry select:focus, form.enquiry textarea:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+      .info-list { display: grid; gap: 16px; margin: 0 0 22px; }
+      .info-list div { display: flex; gap: 12px; }
+      .info-list .ic { flex: 0 0 38px; width: 38px; height: 38px; border-radius: 10px; background: var(--gold-soft); color: var(--gold); display: grid; place-items: center; font-size: 1.05rem; }
+      .info-list b { display: block; }
+      .info-list span, .info-list a { color: var(--ink-soft); font-size: 0.97rem; }
+      .info-list a { color: var(--gold); font-weight: 700; text-decoration: none; }
+      .hours { width: 100%; border-collapse: collapse; font-size: 0.97rem; margin-bottom: 22px; }
+      .hours td { padding: 8px 4px; border-bottom: 1px dashed var(--line); }
+      .hours td:last-child { text-align: right; font-weight: 700; }
+      .mapbox img { border-radius: var(--radius); border: 1px solid var(--line); width: 800px; max-width: 100%; height: auto; }
+      .map-credit { font-size: 0.78rem; color: var(--ink-soft); margin-top: 6px; }
+      .map-credit a { color: var(--ink-soft); }
+
+      /* ---------- footer ---------- */
+      footer.site { background: var(--dark-band); color: var(--dark-band-ink); padding: 44px 0 110px; }
+      footer.site .cols { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 30px; }
+      footer.site h3 { font-size: 1.15rem; margin-bottom: 12px; color: var(--gold-bright); }
+      footer.site a { color: var(--dark-band-ink); text-decoration: none; display: inline-block; padding: 4px 0; min-height: 2rem; }
+      footer.site a:hover { color: var(--gold-bright); }
+      footer.site p { color: #cfc09c; font-size: 0.94rem; margin: 0; }
+      footer.site ul { list-style: none; margin: 0; padding: 0; }
+
+      /* ---------- floating actions ---------- */
+      .wa-float {
+        position: fixed; right: 18px; bottom: 92px; z-index: 60;
+        width: 58px; height: 58px; border-radius: 50%; background: #1faa55;
+        display: grid; place-items: center; box-shadow: 0 10px 26px rgba(0,0,0,0.3);
+      }
+      .wa-float svg { width: 30px; height: 30px; fill: #fff; }
+      .mobile-bar {
+        display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+        background: var(--surface); border-top: 1px solid var(--line);
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); gap: 10px;
+      }
+      .mobile-bar a { flex: 1; }
+
+      @media (max-width: 900px) {
+        .hero-grid, .split, .visit-grid { grid-template-columns: 1fr; }
+        .gallery { grid-template-columns: repeat(2, 1fr); }
+        .stat-row { grid-template-columns: repeat(2, 1fr); }
+        footer.site .cols { grid-template-columns: 1fr; }
+        .hero-badge { left: 10px; }
+      }
+      @media (max-width: 760px) {
+        nav.links {
+          display: none; position: absolute; top: 100%; left: 0; right: 0;
+          background: var(--surface); border-bottom: 1px solid var(--line);
+          flex-direction: column; align-items: stretch; padding: 10px 16px 16px;
+        }
+        nav.links.open { display: flex; }
+        nav.links a { padding: 12px; }
+        .menu-btn { display: block; }
+        .nav .btn-gold { display: none; }
+        header.site .nav { position: relative; }
+        .batch-table { display: none; }
+        .batch-cards { display: grid; gap: 14px; }
+        .bcard { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+        .bcard h3 { font-size: 1.2rem; margin-bottom: 6px; }
+        .bcard p { margin: 0 0 6px; color: var(--ink-soft); font-size: 0.96rem; }
+        .bcard .time { font-weight: 800; color: var(--gold); }
+        .mobile-bar { display: flex; }
+        .wa-float { bottom: 96px; }
+        section { padding: 48px 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .btn { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <div class="topstrip">
+      <div class="wrap">
+        <span>Admissions Open — New Batches for NIFT · NID · UCEED · B.Arch 2027</span>
+        <span><span class="stars" aria-hidden="true">★★★★★</span> 4.7 · 184 ratings on JustDial</span>
+        <a href="tel:+917870192349">Call: +91 78701 92349</a>
+      </div>
+    </div>
+
+    <header class="site">
+      <div class="wrap nav">
+        <a class="brand" href="#top" aria-label="Kala Sanskar Design Studio — home">
+          <span class="brand-mark" aria-hidden="true">क</span>
+          <span>
+            <span class="brand-name">Kala Sanskar</span><br />
+            <span class="brand-sub">Design Studio · Gaya · Est. 1999</span>
+          </span>
+        </a>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">☰</button>
+        <nav class="links" id="navLinks" aria-label="Main">
+          <a href="#toppers">Toppers</a>
+          <a href="#courses">Courses</a>
+          <a href="#batches">Batches</a>
+          <a href="#why">Why Us</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#visit">Visit Us</a>
+        </nav>
+        <a class="btn btn-gold" href="tel:+917870192349">Call Now</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ================= HERO ================= -->
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <div class="dev">कला संस्कार · By Rathore Sir</div>
+            <h1>Shaping Creative Minds. <em>Building Bright Futures.</em></h1>
+            <p class="lede">
+              Gaya&rsquo;s own design-entrance institute since 1999. One-to-one mentored preparation for
+              <strong>NIFT, NID, UCEED, CEED, B.Arch &amp; NATA</strong> — drawing, design aptitude, situation test
+              and portfolio, taught the way these exams actually demand.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-gold" href="#enquiry">Book a Free Demo Class</a>
+              <a class="btn btn-outline" href="#toppers">See 2026 Results</a>
+            </div>
+            <div class="stat-row">
+              <div class="stat"><b>1999</b><span>Teaching in Gaya since</span></div>
+              <div class="stat"><b>7 in Top 100</b><span>NIFT 2026 All-India Ranks</span></div>
+              <div class="stat"><b>67 / 72</b><span>Students selected in 2014</span></div>
+              <div class="stat"><b>4.7 ★</b><span>184 JustDial ratings</span></div>
+            </div>
+          </div>
+          <div class="hero-photo">
+            <img src="assets/hero-class.jpg" alt="A student sketching in a design-studio classroom while classmates work at their desks" />
+            <div class="hero-badge"><b>AIR 6</b><span>Our top NIFT rank, 2026</span></div>
+          </div>
+          <p class="sample-note" style="margin-top: 18px;">Photo: representative image of a design-studio class.</p>
+        </div>
+        <div class="ticker" aria-hidden="true">
+          <div class="wrap">
+            <span>NIFT</span><span>NID</span><span>UCEED</span><span>CEED</span><span>B.ARCH</span><span>NATA</span><span>ART &amp; CRAFT</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= TOPPERS ================= -->
+      <section class="dark" id="toppers">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="rule"></div>
+            <h2>Our Shining Stars — Results 2026</h2>
+            <p>Seven Kala Sanskar students finished inside the All-India Top 100 in NIFT 2026 — led by Zara at AIR 6. This is the record new batches train against.</p>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="Results by exam">
+            <button class="tab" role="tab" aria-selected="true" data-tab="nift" id="tab-nift">NIFT 2026</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="nid" id="tab-nid">NID 2026</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="legacy" id="tab-legacy">The Glorious Past</button>
+          </div>
+
+          <div id="panel-nift" role="tabpanel" aria-labelledby="tab-nift">
+            <div class="topper-grid">
+              <article class="topper first">
+                <span class="crown" aria-hidden="true">★</span>
+                <div class="avatar" aria-hidden="true">Z</div>
+                <div class="air"><small>AIR</small> 6</div>
+                <h3>Zara</h3>
+                <p>NIFT Entrance 2026</p>
+              </article>
+              <article class="topper">
+                <div class="avatar" aria-hidden="true">O</div>
+                <div class="air"><small>AIR</small> 11</div>
+                <h3>Omanshi</h3>
+                <p>NIFT Entrance 2026</p>
+              </article>
+              <article class="topper">
+                <div class="avatar" aria-hidden="true">A</div>
+                <div class="air"><small>AIR</small> 39</div>
+                <h3>Aastha</h3>
+                <p>NIFT Entrance 2026</p>
+              </article>
+              <article class="topper">
+                <div class="avatar" aria-hidden="true">A</div>
+                <div class="air"><small>AIR</small> 64</div>
+                <h3>Anvi</h3>
+                <p>NIFT Entrance 2026</p>
+              </article>
+              <article class="topper">
+                <div class="avatar" aria-hidden="true">R</div>
+                <div class="air"><small>AIR</small> 91</div>
+                <h3>Riya</h3>
+                <p>NIFT Entrance 2026</p>
+              </article>
+              <article class="topper">
+                <div class="avatar" aria-hidden="true">S</div>
+                <div class="air"><small>AIR</small> 94</div>
+                <h3>Sumedha</h3>
+                <p>NIFT Entrance 2026</p>
+              </article>
+              <article class="topper">
+                <div class="avatar" aria-hidden="true">S</div>
+                <div class="air"><small>AIR</small> 99</div>
+                <h3>Satyam</h3>
+                <p>NIFT Entrance 2026</p>
+              </article>
+            </div>
+            <p class="rank-note">…and many more selections beyond the Top 100. Full result posters are on our Instagram — <a href="https://www.instagram.com/p/DZIRdo6p65c/" target="_blank" rel="noopener" style="color: var(--gold-bright); font-weight: 700;">see the NIFT 2026 post</a>.</p>
+          </div>
+
+          <div id="panel-nid" role="tabpanel" aria-labelledby="tab-nid" hidden>
+            <div class="topper-grid">
+              <article class="topper first">
+                <span class="crown" aria-hidden="true">★</span>
+                <div class="avatar" aria-hidden="true">22</div>
+                <div class="air"><small>AIR</small> 22</div>
+                <h3>NID Topper</h3>
+                <p>NID Entrance 2026</p>
+              </article>
+              <article class="topper">
+                <div class="avatar" aria-hidden="true">82</div>
+                <div class="air"><small>AIR</small> 82</div>
+                <h3>NID Topper</h3>
+                <p>NID Entrance 2026</p>
+              </article>
+            </div>
+            <p class="rank-note">Two of our students cleared the NID entrance with All-India Ranks <b>22</b> and <b>82</b> — among the hardest design seats in the country to win.</p>
+          </div>
+
+          <div id="panel-legacy" role="tabpanel" aria-labelledby="tab-legacy" hidden>
+            <div class="topper-grid">
+              <article class="topper first">
+                <div class="avatar" aria-hidden="true">67</div>
+                <div class="air">67 <small>of</small> 72</div>
+                <h3>Selected in 2014</h3>
+                <p>One single batch&rsquo;s result</p>
+              </article>
+              <article class="topper">
+                <div class="avatar" aria-hidden="true">27</div>
+                <div class="air">27 <small>Years</small></div>
+                <h3>Since 1999</h3>
+                <p>Design coaching in Gaya</p>
+              </article>
+              <article class="topper">
+                <div class="avatar" aria-hidden="true">4+</div>
+                <div class="air">4 <small>Exams</small></div>
+                <h3>Every Year</h3>
+                <p>NIFT · NID · UCEED · B.Arch toppers</p>
+              </article>
+            </div>
+            <p class="rank-note">Year after year, Kala Sanskar posters carry fresh All-India Ranks across NIFT, NID, UCEED and B.Arch — the &ldquo;glorious past&rdquo; our students promise to beat.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= COURSES ================= -->
+      <section id="courses">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="rule"></div>
+            <h2>Courses We Prepare You For</h2>
+            <p>Every course is built around the real exam pattern — the drawing paper, the aptitude paper, and the studio/situation round that follows.</p>
+          </div>
+          <div class="course-grid">
+            <article class="course">
+              <div class="exam">NIFT</div>
+              <h3>Fashion &amp; Design — UG &amp; PG</h3>
+              <p>For India&rsquo;s National Institute of Fashion Technology campuses — Delhi, Mumbai, Bengaluru, Kolkata and more.</p>
+              <ul>
+                <li>CAT — drawing, colour &amp; composition</li>
+                <li>GAT — aptitude, English &amp; GK</li>
+                <li>Situation Test — 3D model making</li>
+              </ul>
+              <div class="who">For: Class 12 students &amp; graduates</div>
+            </article>
+            <article class="course">
+              <div class="exam">NID</div>
+              <h3>Design — B.Des &amp; M.Des</h3>
+              <p>For the National Institute of Design, Ahmedabad and its campuses — the most competitive design seats in India.</p>
+              <ul>
+                <li>Prelims — design aptitude &amp; drawing</li>
+                <li>Mains — studio test &amp; portfolio</li>
+                <li>Interview preparation</li>
+              </ul>
+              <div class="who">For: Class 12 students &amp; graduates</div>
+            </article>
+            <article class="course">
+              <div class="exam">UCEED</div>
+              <h3>B.Des at IITs</h3>
+              <p>For B.Des at IIT Bombay, Delhi, Guwahati, Hyderabad and IIITDM Jabalpur, through IIT Bombay&rsquo;s UCEED.</p>
+              <ul>
+                <li>Visualisation &amp; spatial ability</li>
+                <li>Observation &amp; design sensitivity</li>
+                <li>Drawing paper practice</li>
+              </ul>
+              <div class="who">For: Class 12 (Science stream)</div>
+            </article>
+            <article class="course">
+              <div class="exam">CEED</div>
+              <h3>M.Des at IITs &amp; IISc</h3>
+              <p>Postgraduate design entry for graduates who want an M.Des from IITs and IISc Bengaluru.</p>
+              <ul>
+                <li>Part A — aptitude &amp; visual reasoning</li>
+                <li>Part B — drawing &amp; creativity</li>
+                <li>Portfolio &amp; interview guidance</li>
+              </ul>
+              <div class="who">For: Graduates in any discipline</div>
+            </article>
+            <article class="course">
+              <div class="exam">B.Arch</div>
+              <h3>Architecture — JEE Main Paper 2</h3>
+              <p>For B.Arch seats through JEE Main Paper 2 at NITs, SPAs and other top architecture schools.</p>
+              <ul>
+                <li>Freehand drawing &amp; perspective</li>
+                <li>Aesthetics &amp; 3D perception</li>
+                <li>Maths &amp; aptitude support</li>
+              </ul>
+              <div class="who">For: Class 12 with Maths</div>
+            </article>
+            <article class="course">
+              <div class="exam">NATA</div>
+              <h3>Architecture Aptitude Test</h3>
+              <p>The National Aptitude Test in Architecture — the qualifying route for B.Arch admissions across India.</p>
+              <ul>
+                <li>Drawing &amp; composition</li>
+                <li>Visual reasoning &amp; perception</li>
+                <li>Architecture awareness &amp; GK</li>
+              </ul>
+              <div class="who">For: Class 12 students &amp; droppers</div>
+            </article>
+          </div>
+          <p style="margin-top: 20px; color: var(--ink-soft);">
+            <strong style="color: var(--ink);">Also at the studio:</strong> Drawing, Painting and Arts &amp; Crafts classes —
+            including the <strong style="color: var(--ink);">Sunday Art &amp; Craft batch</strong> for younger students building their basics early.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= BATCHES ================= -->
+      <section class="alt" id="batches">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="rule"></div>
+            <h2>Batches &amp; Timings</h2>
+            <p>Pick the batch that matches where you are — school student, dropper, or a young artist starting early. The studio runs Monday to Saturday, 10:00 AM – 7:00 PM.</p>
+          </div>
+
+          <table class="batch-table">
+            <thead>
+              <tr><th scope="col">Batch</th><th scope="col">Who it is for</th><th scope="col">Days</th><th scope="col">Timing</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="bname">Foundation Batch</td>
+                <td>Class 11–12 students starting design preparation alongside school — drawing basics to exam level, step by step.</td>
+                <td>Mon – Sat</td>
+                <td class="time">Within studio hours<br />10 AM – 7 PM</td>
+              </tr>
+              <tr>
+                <td class="bname">Target Batch</td>
+                <td>Class 12 &amp; dropper students aiming at the coming NIFT / NID / UCEED / B.Arch season — full syllabus, mocks and situation-test practice.</td>
+                <td>Mon – Sat</td>
+                <td class="time">Within studio hours<br />10 AM – 7 PM</td>
+              </tr>
+              <tr>
+                <td class="bname">Test &amp; Practice Batch</td>
+                <td>Final-stage revision through test classes and regular evaluations before the exam — the February test-class series.</td>
+                <td>As scheduled</td>
+                <td class="time">Announced at the studio</td>
+              </tr>
+              <tr>
+                <td class="bname">Sunday Art &amp; Craft Batch</td>
+                <td>Younger students and beginners — drawing, painting and craft fundamentals that become tomorrow&rsquo;s design foundation.</td>
+                <td>Sunday</td>
+                <td class="time">Sunday batch hours</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="batch-cards" aria-hidden="true">
+            <article class="bcard">
+              <h3>Foundation Batch</h3>
+              <p>Class 11–12 students starting design preparation alongside school — drawing basics to exam level, step by step.</p>
+              <p>Mon – Sat · <span class="time">Within studio hours, 10 AM – 7 PM</span></p>
+            </article>
+            <article class="bcard">
+              <h3>Target Batch</h3>
+              <p>Class 12 &amp; dropper students aiming at the coming NIFT / NID / UCEED / B.Arch season — full syllabus, mocks and situation-test practice.</p>
+              <p>Mon – Sat · <span class="time">Within studio hours, 10 AM – 7 PM</span></p>
+            </article>
+            <article class="bcard">
+              <h3>Test &amp; Practice Batch</h3>
+              <p>Final-stage revision through test classes and regular evaluations before the exam — the February test-class series.</p>
+              <p>As scheduled · <span class="time">Announced at the studio</span></p>
+            </article>
+            <article class="bcard">
+              <h3>Sunday Art &amp; Craft Batch</h3>
+              <p>Younger students and beginners — drawing, painting and craft fundamentals that become tomorrow&rsquo;s design foundation.</p>
+              <p>Sunday · <span class="time">Sunday batch hours</span></p>
+            </article>
+          </div>
+
+          <p class="batch-note">Your exact batch slot is allotted at admission, around your school or college hours. <b>Call <a href="tel:+917870192349" style="color: var(--gold);">+91 78701 92349</a></b> to ask which slot is open right now — seats in every batch are limited so Rathore Sir can check every student&rsquo;s work personally.</p>
+        </div>
+      </section>
+
+      <!-- ================= WHY / ABOUT ================= -->
+      <section id="why">
+        <div class="wrap split">
+          <div>
+            <div class="rule"></div>
+            <h2 style="font-size: clamp(1.8rem, 3.6vw, 2.5rem); margin-bottom: 12px;">Learn Directly from Rathore Sir</h2>
+            <p style="color: var(--ink-soft); margin: 0;">
+              Kala Sanskar was founded by <strong style="color: var(--ink);">Rajesh Rathore — Rathore Sir</strong> — and he still
+              teaches the way he started in 1999: at the drawing board, next to the student. Generations of Gaya&rsquo;s
+              design students have gone from his studio to NIFT, NID, IIT and architecture campuses across India.
+            </p>
+            <div class="why-list">
+              <div class="why-item">
+                <span class="n">1</span>
+                <div><h3>Personal checking, every class</h3><p>Small batches mean your drawing is seen, corrected and pushed further in every session — not lost in a crowd.</p></div>
+              </div>
+              <div class="why-item">
+                <span class="n">2</span>
+                <div><h3>Regular tests &amp; evaluation</h3><p>Timed tests on the real exam pattern keep your speed and accuracy honest, month after month.</p></div>
+              </div>
+              <div class="why-item">
+                <span class="n">3</span>
+                <div><h3>Situation test &amp; portfolio practice</h3><p>The rounds most students fail are the hands-on ones — model making, studio tasks and portfolio are practised here, not just explained.</p></div>
+              </div>
+              <div class="why-item">
+                <span class="n">4</span>
+                <div><h3>Honest fees, EMI option</h3><p>Reasonably priced courses with an EMI option, and no extra charges — as our students themselves say in their reviews.</p></div>
+              </div>
+            </div>
+          </div>
+          <figure style="margin: 0;">
+            <img class="photo" src="assets/studio-drawing-class.jpg" alt="Students drawing at their boards in a studio classroom while teachers walk between the rows and check their work" />
+            <figcaption class="sample-note">Photo: representative image of a design-studio class.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ================= GALLERY ================= -->
+      <section class="alt" id="gallery">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="rule"></div>
+            <h2>Inside a Design Studio</h2>
+            <p>This is what preparation looks like — boards, pencils, models and hours of guided practice.</p>
+          </div>
+          <div class="gallery">
+            <figure>
+              <img src="assets/studio-life-drawing.jpg" alt="Students at easels in a life-drawing session, sketching from a live model" />
+              <figcaption>Life drawing &amp; observation practice</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/fashion-illustration.jpg" alt="Hands holding a fashion illustration sketch surrounded by other croquis drawings and pencils" />
+              <figcaption>Fashion illustration for NIFT</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/studio-design-desk.jpg" alt="Design students working on large drawing sheets with geometry instruments at a studio table" />
+              <figcaption>Design aptitude desk work</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/hero-class.jpg" alt="A student shading a detailed sketch in a classroom full of design aspirants" />
+              <figcaption>Sketching &amp; shading drills</figcaption>
+            </figure>
+          </div>
+          <p class="sample-note">Gallery photos are representative images of design-studio classes, shown until the studio&rsquo;s own classroom photos are added.</p>
+        </div>
+      </section>
+
+      <!-- ================= REVIEWS ================= -->
+      <section id="reviews">
+        <div class="wrap">
+          <div class="sec-head" style="margin-bottom: 18px;">
+            <div class="rule"></div>
+            <h2>What Students Say</h2>
+          </div>
+          <div class="rating-banner">
+            <span class="score">4.7</span>
+            <span><span style="color: var(--gold); letter-spacing: 2px;" aria-hidden="true">★★★★★</span><br />
+            <strong>184 ratings on JustDial</strong> — real words from our students:</span>
+          </div>
+          <div class="review-grid">
+            <article class="review">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <p>&ldquo;The classes are awesome and teachers are very diligent towards their duty. I am very much thankful, specially to Rathore Sir.&rdquo;</p>
+              <footer>— Ankura, on JustDial</footer>
+            </article>
+            <article class="review">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <p>&ldquo;I highly recommend this place for anyone wanting to improve their skills. Rathore Sir helped me a lot in clearing the exam. Thanks a lot, KSDS!&rdquo;</p>
+              <footer>— Student review, on JustDial</footer>
+            </article>
+            <article class="review">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <p>&ldquo;Rajesh Rathore sir always delivers what a student dreams for.&rdquo;</p>
+              <footer>— Student review, on JustDial</footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ENQUIRY + VISIT ================= -->
+      <section class="alt" id="visit">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="rule"></div>
+            <h2>Visit the Studio / Admission Enquiry</h2>
+            <p>Drop in for a free demo class, or send an enquiry on WhatsApp — fill the form and it reaches the studio directly.</p>
+          </div>
+          <div class="visit-grid">
+            <form class="enquiry" id="enquiry">
+              <label>Student name
+                <input type="text" id="fName" autocomplete="name" placeholder="e.g. Aarav Kumar" required />
+              </label>
+              <label>Your mobile number
+                <input type="tel" id="fPhone" autocomplete="tel" inputmode="tel" placeholder="10-digit mobile number" required />
+              </label>
+              <label>Course you are interested in
+                <select id="fCourse">
+                  <option>NIFT</option>
+                  <option>NID</option>
+                  <option>UCEED (IIT B.Des)</option>
+                  <option>CEED (IIT M.Des)</option>
+                  <option>B.Arch (JEE Main Paper 2)</option>
+                  <option>NATA</option>
+                  <option>Foundation Batch (Class 11–12)</option>
+                  <option>Sunday Art &amp; Craft</option>
+                  <option>Not sure — need guidance</option>
+                </select>
+              </label>
+              <label>Batch
+                <select id="fBatch">
+                  <option>Foundation Batch</option>
+                  <option>Target Batch</option>
+                  <option>Test &amp; Practice Batch</option>
+                  <option>Sunday Art &amp; Craft Batch</option>
+                </select>
+              </label>
+              <label>Message <span style="font-weight: 400; color: var(--ink-soft);">(optional)</span>
+                <textarea id="fMsg" rows="3" placeholder="Current class, school/college, any question…"></textarea>
+              </label>
+              <button class="btn btn-wa" type="submit">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.03h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.22-.08-.38-.12-.54.13-.16.24-.63.8-.77.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.54-1.32-.8-1.9-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.69.31-.24.25-.92.9-.92 2.18s.94 2.52 1.07 2.7c.13.17 1.85 2.82 4.48 3.96.63.27 1.11.43 1.49.55.63.2 1.2.17 1.65.1.5-.07 1.54-.63 1.88-1.2.34-.57.34-1.06.24-1.16-.09-.1-.23-.16-.48-.29"/></svg>
+                Send Enquiry on WhatsApp
+              </button>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--ink-soft);">Opens WhatsApp with your enquiry filled in — just press send there. Prefer talking? <a href="tel:+917870192349" style="color: var(--gold); font-weight: 700;">Call +91 78701 92349</a>.</p>
+            </form>
+
+            <div>
+              <div class="info-list">
+                <div>
+                  <span class="ic" aria-hidden="true">📍</span>
+                  <div><b>Kala Sanskar Design Studio</b>
+                  <span>Near Red Cross Bhawan, Behind Magadh Borewell,<br />Gewal Bigha, Gaya, Bihar</span></div>
+                </div>
+                <div>
+                  <span class="ic" aria-hidden="true">📞</span>
+                  <div><b>Call / WhatsApp</b>
+                  <a href="tel:+917870192349">+91 78701 92349</a></div>
+                </div>
+                <div>
+                  <span class="ic" aria-hidden="true">📷</span>
+                  <div><b>Instagram</b>
+                  <a href="https://www.instagram.com/p/DZIRdo6p65c/" target="_blank" rel="noopener">@kalasanskargaya — results &amp; updates</a></div>
+                </div>
+              </div>
+
+              <table class="hours" aria-label="Studio hours">
+                <tr><td>Monday – Saturday</td><td>10:00 AM – 7:00 PM</td></tr>
+                <tr><td>Sunday</td><td>Art &amp; Craft batch</td></tr>
+              </table>
+
+              <div class="mapbox">
+                <img src="assets/map-gewal-bigha.png" width="800" height="520" alt="Map of Gewal Bigha, Gaya with a pin near Red Cross Bhawan showing the studio location" />
+                <div class="map-credit"><a href="https://www.facebook.com/maps/attribution_terms" target="_blank" rel="noopener">© OpenStreetMap contributors, Map Data Legal Notices</a></div>
+              </div>
+              <p style="margin-top: 14px;">
+                <a class="btn btn-ink" href="https://www.google.com/maps/dir/?api=1&destination=Kala%20Sanskar%20Design%20Studio%2C%20Near%20Red%20Cross%20Bhawan%2C%20Behind%20Magadh%20Borewell%2C%20Gewal%20Bigha%2C%20Gaya%2C%20Bihar" target="_blank" rel="noopener">Get Directions</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site">
+      <div class="wrap cols">
+        <div>
+          <h3>Kala Sanskar Design Studio</h3>
+          <p>Design-entrance coaching in Gaya since 1999, by Rathore Sir.<br />Shaping Creative Minds. Building Bright Futures.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="#toppers">2026 Toppers</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#batches">Batches &amp; Timings</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="tel:+917870192349">+91 78701 92349</a></li>
+            <li><a href="#visit">Gewal Bigha, Gaya, Bihar</a></li>
+            <li><a href="https://www.instagram.com/p/DZIRdo6p65c/" target="_blank" rel="noopener">Instagram — @kalasanskargaya</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/917870192349?text=Namaste!%20Mujhe%20Kala%20Sanskar%20Design%20Studio%20mein%20admission%20ki%20jaankari%20chahiye." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.03h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.22-.08-.38-.12-.54.13-.16.24-.63.8-.77.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.54-1.32-.8-1.9-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.69.31-.24.25-.92.9-.92 2.18s.94 2.52 1.07 2.7c.13.17 1.85 2.82 4.48 3.96.63.27 1.11.43 1.49.55.63.2 1.2.17 1.65.1.5-.07 1.54-.63 1.88-1.2.34-.57.34-1.06.24-1.16-.09-.1-.23-.16-.48-.29"/></svg>
+    </a>
+
+    <div class="mobile-bar">
+      <a class="btn btn-gold" href="tel:+917870192349">📞 Call Now</a>
+      <a class="btn btn-wa" href="https://wa.me/917870192349?text=Namaste!%20Mujhe%20Kala%20Sanskar%20Design%20Studio%20mein%20admission%20ki%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+
+    <script>
+      // Mobile menu
+      var menuBtn = document.getElementById('menuBtn');
+      var navLinks = document.getElementById('navLinks');
+      menuBtn.addEventListener('click', function () {
+        var open = navLinks.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        menuBtn.textContent = open ? '✕' : '☰';
+      });
+      navLinks.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A') {
+          navLinks.classList.remove('open');
+          menuBtn.setAttribute('aria-expanded', 'false');
+          menuBtn.textContent = '☰';
+        }
+      });
+
+      // Toppers tabs
+      var tabs = document.querySelectorAll('.tab');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          tabs.forEach(function (t) { t.setAttribute('aria-selected', 'false'); });
+          tab.setAttribute('aria-selected', 'true');
+          ['nift', 'nid', 'legacy'].forEach(function (key) {
+            document.getElementById('panel-' + key).hidden = key !== tab.getAttribute('data-tab');
+          });
+        });
+      });
+
+      // Enquiry form -> WhatsApp with the details filled in
+      document.getElementById('enquiry').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('fName').value.trim();
+        var phone = document.getElementById('fPhone').value.trim();
+        var course = document.getElementById('fCourse').value;
+        var batch = document.getElementById('fBatch').value;
+        var msg = document.getElementById('fMsg').value.trim();
+        var lines = [
+          'Namaste! Kala Sanskar Design Studio — Admission Enquiry',
+          'Name: ' + name,
+          'Mobile: ' + phone,
+          'Course: ' + course,
+          'Batch: ' + batch
+        ];
+        if (msg) lines.push('Message: ' + msg);
+        window.open('https://wa.me/917870192349?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+      });
+    </script>
+  </body>
+</html>
